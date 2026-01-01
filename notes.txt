@@ -1,2 +1,3 @@
+Main Branch says: Java is Powerful
 Hey Lets see working of git reset hard
 Login feature: User enters username and password
