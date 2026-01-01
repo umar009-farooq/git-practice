@@ -1,0 +1,2 @@
+Hey Lets see working of git reset hard
+
