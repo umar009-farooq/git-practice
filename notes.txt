@@ -1,3 +1,4 @@
+This is the first line from feature conflict
 This is my first line from main
 Feature branch says:Java is versatile
 Hey Lets see working of git reset hard
